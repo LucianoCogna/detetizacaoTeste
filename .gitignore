@@ -1,0 +1,17 @@
+# Dados reais de clientes (nao versionar)
+/Farmaconde/
+/Farmaconde.zip
+
+# Configuracao local do Claude Code
+/.claude/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Build
+app/client/dist/
+
+# Temporarios do servidor (docx/pdf gerados em runtime)
+app/server/tmp/*
+!app/server/tmp/.gitkeep
